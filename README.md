@@ -1,5 +1,7 @@
 # Pretty Soldier Sailor Moon (arcade, 1995) — tradução PT-BR
 
+> Todas as minhas traduções PT-BR: **[anondaniel.github.io](https://anondaniel.github.io)**
+
 Tradução para português brasileiro de **Pretty Soldier Sailor Moon** (Gazelle/Banpresto, 1995), conjunto `sailormnu` do MAME/FBNeo.
 Só texto, em ASCII **sem acentos** (o jogo não tem letras acentuadas). Muda um único arquivo do conjunto: `bpsm945a.u45`.
 
